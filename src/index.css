@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800;900&family=Space+Mono:wght@400;700&family=Orbitron:wght@400;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 3%;
+    --foreground: 0 0% 95%;
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 214 100% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 100% 27%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 220 30% 8%;
+    --muted-foreground: 210 20% 55%;
+    --accent: 214 80% 60%;
+    --accent-foreground: 0 0% 95%;
+    --destructive: 5 100% 68%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 100% 45% / 0.25;
+    --input: 214 100% 45% / 0.15;
+    --ring: 214 100% 55%;
+    --chart-1: 214 100% 55%;
+    --chart-2: 0 100% 40%;
+    --chart-3: 190 100% 55%;
+    --chart-4: 45 90% 55%;
+    --chart-5: 0 0% 55%;
+    --radius: 0.75rem;
+    --font-heading: 'Orbitron', 'Heebo', sans-serif;
+    --font-body: 'Heebo', sans-serif;
+    --font-display: 'Space Mono', monospace;
+    --font-mono: 'Space Mono', monospace;
+
+    --pitch1: #020410;
+    --pitch2: #030818;
+    --pitch3: #010208;
+    --panel: rgba(2,6,20,.88);
+    --panel-solid: #030918;
+    --panel2: rgba(0,61,165,.06);
+    --gold: #C9A84C;
+    --gold-d: #E8C46A;
+    --green: #00A8E8;
+    --blue: #5CC8FF;
+    --red: #C8102E;
+    --txt: #E8F4FF;
+    --muted-color: #8ea9c7;
+    --line: rgba(0,61,165,.12);
+    --border-color: rgba(0,120,220,.3);
+
+    --sidebar-background: 240 5% 12%;
+    --sidebar-foreground: 220 10% 95%;
+    --sidebar-primary: 45 90% 61%;
+    --sidebar-primary-foreground: 240 6% 7%;
+    --sidebar-accent: 240 5% 16%;
+    --sidebar-accent-foreground: 220 10% 95%;
+    --sidebar-border: 0 0% 100% / 0.10;
+    --sidebar-ring: 45 90% 61%;
+  }
+
+  .dark {
+    --background: 0 0% 3%;
+    --foreground: 0 0% 95%;
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 214 100% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 100% 27%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 220 30% 8%;
+    --muted-foreground: 210 20% 55%;
+    --accent: 214 80% 60%;
+    --accent-foreground: 0 0% 95%;
+    --destructive: 5 100% 68%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 100% 45% / 0.25;
+    --input: 214 100% 45% / 0.15;
+    --ring: 214 100% 55%;
+    --chart-1: 214 100% 55%;
+    --chart-2: 0 100% 40%;
+    --chart-3: 190 100% 55%;
+    --chart-4: 45 90% 55%;
+    --chart-5: 0 0% 55%;
+    --sidebar-background: 0 0% 7%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 145 100% 45%;
+    --sidebar-primary-foreground: 0 0% 3%;
+    --sidebar-accent: 0 0% 10%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 145 100% 45% / 0.20;
+    --sidebar-ring: 145 100% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
+
+/* WC2026 Official Dark background */
+body {
+  background:
+    radial-gradient(ellipse 70% 50% at 20% 80%, rgba(139,0,0,.18), transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 20%, rgba(0,61,165,.22), transparent 55%),
+    radial-gradient(ellipse 80% 60% at 50% 110%, rgba(0,40,100,.15), transparent 50%),
+    linear-gradient(180deg, #020410 0%, #030818 50%, #010208 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* Hide number input spinners */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Mobile tap highlight */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scrollbar styling */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(0,0,0,.2);
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,.15);
+  border-radius: 3px;
+}
