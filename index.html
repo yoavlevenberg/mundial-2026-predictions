@@ -4,6 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>מונדיאל 2026 - ליגת ניחושים (דמו)</title>
+    <!-- Visit counter: no cookies and no names. Runs only on the published site. Nothing after ? or # is sent. -->
+    <script>
+      window.cleanVisit = (type, data) => {
+        const clean = (address) => (address || '').replace(/[?#].*$/, '');
+        return { ...data, url: clean(data.url), referrer: clean(data.referrer) };
+      };
+    </script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="c6e1c592-159b-4a01-8ffb-86bed2c581a6" data-domains="yoavlevenberg.github.io" data-before-send="cleanVisit"></script>
   </head>
   <body>
     <div id="root"></div>
